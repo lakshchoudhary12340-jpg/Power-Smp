@@ -147,7 +147,7 @@ public class PowerMenuGUI implements InventoryHolder {
             } else {
                 player.sendMessage(ChatColor.RED + "You already chose a power.");
             }
-            Bukkit.getScheduler().runTask(plugin, player::closeInventory);
+            Bukkit.getScheduler().runTask(plugin, () -> player.closeInventory());
         } else {
             plugin.getEffects().toggle(player, power);
             Bukkit.getScheduler().runTask(plugin, () -> open(player));
