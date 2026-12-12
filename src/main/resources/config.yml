@@ -1,0 +1,39 @@
+# Superhero Powers Plugin Configuration
+# (Player data is stored separately in data.yml)
+
+settings:
+  # Whether players keep their powers after dying
+  keep-powers-on-death: true
+
+  # Flight: hover speed, and Superman dash speed when sprinting while flying (blocks per tick)
+  flight-fly-speed: 0.15
+  flight-speed: 1.0
+
+  # Super Speed walking speed (0.2 is normal, max 1.0)
+  speed-multiplier: 0.6
+
+  # Strength: damage multiplier and mining speed (Haste level 1-5)
+  strength-damage-multiplier: 2.0
+  strength-block-break-power: 3
+
+  # Fire blast explosion power and whether it destroys blocks
+  fire-blast-yield: 2.0
+  fire-blast-break-blocks: false
+
+  # Teleportation ranges
+  blink-range: 8.0
+  player-teleport-range: 50.0
+
+  # Ice power radius (blocks of ice around your feet)
+  ice-radius: 3
+
+  # Time stop range
+  time-stop-range: 15.0
+
+  # Gravity control: how far you can grab, how far away held objects float, throw strength
+  gravity-range: 25.0
+  gravity-max-hold-distance: 12.0
+  gravity-throw-power: 2.0
+
+  # Power steal cooldown in ticks (20 ticks = 1 second). 0 = no cooldown
+  steal-cooldown: 0

@@ -1,0 +1,48 @@
+name: SuperheroPowers
+version: 1.0.0
+main: com.superhero.powers.SuperheroPowersPlugin
+api-version: '1.21'
+description: A superhero power system with flight, speed, strength, and more.
+author: Conny
+commands:
+  powers:
+    description: Open the superhero powers menu
+    usage: /powers
+    permission: superhero.powers.menu
+permissions:
+  superhero.powers.menu:
+    description: Access the /powers GUI menu
+    default: true
+  superhero.powers.all:
+    description: Access all superhero powers
+    default: op
+  superhero.powers.steal:
+    description: Use the power steal ability
+    default: true
+  superhero.powers.flight:
+    description: Use flight power
+    default: true
+  superhero.powers.speed:
+    description: Use super speed power
+    default: true
+  superhero.powers.strength:
+    description: Use super strength power
+    default: true
+  superhero.powers.gravity:
+    description: Use gravity control power
+    default: true
+  superhero.powers.fire:
+    description: Use fire powers
+    default: true
+  superhero.powers.ice:
+    description: Use ice powers
+    default: true
+  superhero.powers.teleport:
+    description: Use teleportation power
+    default: true
+  superhero.powers.invisibility:
+    description: Use invisibility power
+    default: true
+  superhero.powers.timestop:
+    description: Use time stop power
+    default: op
